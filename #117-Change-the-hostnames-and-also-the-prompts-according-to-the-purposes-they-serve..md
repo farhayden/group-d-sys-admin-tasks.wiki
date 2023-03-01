@@ -16,3 +16,6 @@ Manager
 
 ![script](https://user-images.githubusercontent.com/83618008/222050466-98586c96-3460-4839-ac77-a4ed7ff2f770.png)
 
+![hello-system-status](https://user-images.githubusercontent.com/83618008/222051799-ade4a0cf-12ab-45bc-8053-7966840c882e.png)
+
+
