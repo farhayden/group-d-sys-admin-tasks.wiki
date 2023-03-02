@@ -43,6 +43,13 @@ The purpose of this sub ticket is for updating the configurations on the Managem
 
 ![Backup-server-configs-update](https://user-images.githubusercontent.com/83618008/222314174-cf8f639e-a4d4-48f9-95d3-e831a8b0cb7a.png)
 
+- ` Application ` server
+
+![image](https://user-images.githubusercontent.com/83617997/222362284-c7c6f84f-7e38-4551-af6e-e4d7725ce02e.png)
+
+- ` Database` server
+
+![image](https://user-images.githubusercontent.com/83617997/222362384-bcbf0d84-7eca-43b5-bd40-cdabdfec4ac8.png)
 
 
 
