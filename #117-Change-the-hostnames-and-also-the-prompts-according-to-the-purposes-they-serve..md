@@ -12,6 +12,10 @@ Manager
 
 - Management
 
+## Team Member
+
+- Francis Hayden ` HAYDEFA1 `
+
 ## Screenshots
 
 ![defined_targets](https://user-images.githubusercontent.com/83618008/222050402-1857754a-489b-4f1c-a4a4-eb76997ebcfb.png)
