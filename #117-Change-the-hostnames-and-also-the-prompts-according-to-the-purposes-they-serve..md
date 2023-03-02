@@ -8,6 +8,10 @@ After that, complete lab 2.1 found on the MS team Class Notebook. You'll do the 
 Cheers
 Manager
 
+## Servers Involved
+
+- Management
+
 ## Screenshots
 
 ![defined_targets](https://user-images.githubusercontent.com/83618008/222050402-1857754a-489b-4f1c-a4a4-eb76997ebcfb.png)
