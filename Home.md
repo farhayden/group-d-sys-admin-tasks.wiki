@@ -1,5 +1,10 @@
 # Welcome to the group-d-sys-admin-tasks wiki!
 
+Team Members:
+
+- Gregory Seal
+- Francis Hayden
+
 ## Group-d Server Details
 
 - Management Server IP address ` 68.218.47.211 ` (Puppet Master)
