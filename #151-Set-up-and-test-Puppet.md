@@ -128,7 +128,11 @@ Manager
 - Restart puppetmaster
 
 
+## Problems Encountered
 
+The original management had several issues with the ram memory allocation for the starting/restarting of puppetserver. After half a day of troubleshooting and trial and error we decided as a team to try the install on another server and it was successful after the first attempt.
+
+We have decided to switch server roles going forward by making the ` Database ` server the ` Management ` server and vice versa. 
 
 
 
