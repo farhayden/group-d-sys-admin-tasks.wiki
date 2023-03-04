@@ -85,7 +85,7 @@ Manager
 
 - Set up hostname resolution for servers Management and Database on Management servers' ` /etc/hosts ` file
 
-![etc-hosts-file](https://user-images.githubusercontent.com/83618008/222931460-bf163b5e-f25e-4d00-ad7d-000293fc99fe.png)
+![etc-hosts-file](https://user-images.githubusercontent.com/83618008/222932150-e4b3d974-4d43-48fc-b7aa-96c701f9d64f.png)
 
 - ` puppetserver ` service status
 
