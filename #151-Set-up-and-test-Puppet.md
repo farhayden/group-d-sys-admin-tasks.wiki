@@ -20,6 +20,10 @@ Manager
 
 ## Commands Used
 
+- Checking ram (human readable format)
+
+` free -h `
+
 - Updating package list
 
 ` sudo apt-get update -y `
@@ -70,6 +74,10 @@ Manager
 
 
 ## Screenshots
+
+- Checking available ram (human readable format)
+
+![available-ram](https://user-images.githubusercontent.com/83618008/222867927-67f7f9a7-39b4-41dd-9e1b-cedd00d6b977.png)
 
 - Updating package list
 
