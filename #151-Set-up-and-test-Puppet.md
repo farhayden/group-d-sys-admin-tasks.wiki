@@ -32,29 +32,24 @@ Manager
 
 ` sudo vim /etc/hosts `
 
-` 68.218.47.211 puppetmaster puppet `
+` 68.218.47.211 mgmt-x.foo.org.nz `
 
-` 68.218.47.185 puppetclient `
+` 68.218.47.185 db-x.foo.org.nz `
 
 - Install Puppet Server on Master node (version 6)
 
-` wget https://apt.puppetlabs.com/puppet6-release-focal.deb `
-
-- Once download is complete, install the package by using below command
-
-` sudo dpkg -i puppet6-release-focal.deb `
-
-- Update the package repository
+` sudo apt update `
+` sudo apt install wget `
+` curl -O https://apt.puppet.com/puppet6-release-bionic.deb `
+` sudo apt install ./puppet6-release-bionic.deb `
 
 ` sudo apt-get update -y `
 
 - Check for directory ` /etc/puppetlabs/code/environments/production/manifests/ ` if it doesn't exist create it
 
-` cd /etc `
+` cd /etc/puppetlabs/code/environments/production/manifests/ `
 
-` mkdir /puppetlabs ` continue changing to the next directory and making the next directory from there until you have the full path.
-
-- Making the ` site.pp ` file
+- Making the ` site.pp ` file inside the ` /manifests/ `
 
 ` sudo touch site.pp `
 
@@ -64,11 +59,13 @@ Manager
 
 - In the ` puppetserver ` file, modify the following line to change the memory size to 1GB
 
-` JAVA_ARGS="-Xms1g -Xmx1g -Djruby.logger.class=com.puppetlabs.jruby_utils.jruby.Slf4jLogger" `
+` JAVA_ARGS="-Xms250m -Xmx250m -Djruby.logger.class=com.puppetlabs.jruby_utils.jruby.Slf4jLogger" `
 
 - Restart puppetmaster
 
 ` systemctl restart puppetmaster `
+
+
 
 
 
