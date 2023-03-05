@@ -99,7 +99,11 @@ Manager
 
 The original management had several issues with the ram memory allocation for the starting/restarting of puppetserver. After half a day of troubleshooting and trial and error we decided as a team to try the install on another server and it was successful after the first attempt.
 
-We have decided to switch server roles going forward by making the ` Database ` server the ` Management ` server and vice versa. 
+We have decided to switch server roles going forward by making the ` Database ` server the ` Management ` server.
+
+The original server we chose had alot of bugs and would not start puppet master even after changing the ram size in the ` /etc/default/puppetserver ` directory file. We will be having a look at what went wrong and making a ticket for the studio 5&6 Operations Engineering team for some more experienced troubleshooting and analysis.
+
+  
 
 
 
