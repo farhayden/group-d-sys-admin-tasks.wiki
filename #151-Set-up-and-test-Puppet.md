@@ -95,6 +95,10 @@ Manager
 
 ![puppet-conf-file](https://user-images.githubusercontent.com/83618008/222931549-eb39d021-7de2-4036-85ba-ac4db4ec690e.png)
 
+- list ca
+
+![list-certificates](https://user-images.githubusercontent.com/83618008/222934469-4c3095c6-0f65-445c-b952-efbcf2538f01.png)
+
 ## Problems Encountered
 
 The original management had several issues with the ram memory allocation for the starting/restarting of puppetserver. After half a day of troubleshooting and trial and error we decided as a team to try the install on another server and it was successful after the first attempt.
