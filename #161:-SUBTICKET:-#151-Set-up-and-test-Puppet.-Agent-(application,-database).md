@@ -74,7 +74,7 @@ runinterval = 1h
 
 ` sudo systemctl enable puppet `
 
-### check connection with puppetserver
+### check and refresh connection with puppetserver
 
 ` sudo /opt/puppetlabs/bin/puppet agent --test `
 
