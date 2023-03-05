@@ -57,18 +57,13 @@ Manager
 
 ` sudo nano /etc/default/puppetserver `
 
-- In the ` puppetserver ` file, modify the following line to change the memory size to 1GB
+- In the ` puppetserver ` file, modify the following line to change the memory size to 250 megabites
 
 ` JAVA_ARGS="-Xms250m -Xmx250m -Djruby.logger.class=com.puppetlabs.jruby_utils.jruby.Slf4jLogger" `
 
 - Restart puppetmaster
 
 ` systemctl restart puppetmaster `
-
-
-
-
-
 
 ## Screenshots
 
@@ -82,7 +77,7 @@ Manager
 
 - Set up hostname resolution for servers Management and Database on Management servers' ` /etc/hosts ` file
 
-![etc-hosts-file](https://user-images.githubusercontent.com/83618008/222932150-e4b3d974-4d43-48fc-b7aa-96c701f9d64f.png)
+![etc-hosts-file](https://user-images.githubusercontent.com/83618008/222938123-8737e5d9-7097-455b-aa94-71a0fa64d20f.png)
 
 - ` puppetserver ` service status
 
@@ -90,11 +85,15 @@ Manager
 
 - Puppet configuration file
 
-![puppet-conf-file](https://user-images.githubusercontent.com/83618008/222931549-eb39d021-7de2-4036-85ba-ac4db4ec690e.png)
+![puppet-conf-file](https://user-images.githubusercontent.com/83618008/222938302-14722701-0b2f-4408-bcda-a5308752470d.png)
 
-- list ca
+- list requested and signed certificates
 
-![list-certificates](https://user-images.githubusercontent.com/83618008/222934469-4c3095c6-0f65-445c-b952-efbcf2538f01.png)
+![list-certificates](https://user-images.githubusercontent.com/83618008/222938392-706be462-9863-425e-b552-25d50e7a971c.png)
+
+- Signing of the requested certificate
+
+![signed-certiifate](https://user-images.githubusercontent.com/83618008/222938594-65203b42-a5c9-4a02-97f7-39112c55fe4e.png)
 
 ## Problems Encountered
 
