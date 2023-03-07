@@ -18,6 +18,60 @@ Manager
 
 - ` Francis Hayden (HAYDEFA1) `
 
+## Commands used on Application Server for Configuring Puppet Agent
+
+- Installation of puppet-agent
+
+` sudo apt update `
+
+` sudo apt install wget `
+
+` curl -O https://apt.puppet.com/puppet6-release-bionic.deb `
+
+` sudo apt install ./puppet6-release-bionic.deb `
+
+` sudo apt update `
+
+` sudo apt install  puppet-agent `
+
+- Edit hosts file
+
+` sudo vim /etc/hosts `
+
+![application-hosts-file](https://user-images.githubusercontent.com/83618008/223327426-0a08b341-b008-4992-aaad-e05999e920da.png)
+
+- Edit the puppet configuration file
+
+` sudo vim /etc/puppetlabs/puppet/puppet.conf
+
+- Start and enable puppet
+
+` sudo systemctl start puppet `
+
+` sudo systemctl enable puppet `
+
+- Request cert from Management server
+
+` sudo /opt/puppetlabs/bin/puppet agent --test `
+
+- Accept certificate on the Management server console
+
+` sudo /opt/puppetlabs/bin/puppetserver ca sign --certname app-x.foo.org.nz `
+
+## Screenshots of Application Server Configuration
+
+- Configuration file
+
+![application-server-puppet-conf-file](https://user-images.githubusercontent.com/83618008/223329802-1c137a65-fd8e-47ce-a183-8da70250ec61.png)
+
+- Application hosts file
+
+![application-hosts-file](https://user-images.githubusercontent.com/83618008/223329889-fd7fb264-1d27-4135-8e53-a72986311ba8.png)
+
+- Configuration success
+
+![application-server-success](https://user-images.githubusercontent.com/83618008/223330011-fe3ba8ce-228c-44c9-890b-1610148eece0.png)
+
 ## Commands used on Management Server for adding a Puppet Agent to it
 
 - Checking ram (human readable format)
