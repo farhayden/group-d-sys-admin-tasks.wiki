@@ -110,6 +110,11 @@ Manager
 
 ![checking-success](https://user-images.githubusercontent.com/83618008/223326089-4dfbc649-88c9-4da4-90c4-cd5f075228c9.png)
 
+- Making a module to make sure all nodes have up to date dependency updates once a day
+
+![update-module](https://user-images.githubusercontent.com/83618008/223386145-8ddd2b3c-a86b-46c3-8087-4d00d5fb4136.png)
+
+
 
 
 
