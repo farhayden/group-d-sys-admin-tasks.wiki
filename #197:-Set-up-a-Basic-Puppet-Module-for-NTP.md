@@ -13,6 +13,12 @@ Ops Team Lead
 
 ` Management `
 
+## Screenshots
+![image](https://user-images.githubusercontent.com/83617997/223614506-128121df-ef93-40ea-aaaa-b74f66531aea.png)
+![image](https://user-images.githubusercontent.com/83617997/223614554-59e4b5aa-dced-470b-a4ec-a33f5443ddf6.png)
+
+
+
 ## Team Member
 
  
