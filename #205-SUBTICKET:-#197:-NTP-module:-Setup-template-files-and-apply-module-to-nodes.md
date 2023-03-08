@@ -129,4 +129,4 @@ To add a template to the module
      }
 
 ## Screenshots
-![image](https://user-images.githubusercontent.com/83617997/223606915-54da86e9-4642-4cd5-9764-45fe5bad3c03.png)
+![image](https://user-images.githubusercontent.com/83617997/223856845-d86abc7b-f0ad-407c-8f56-b0922fc781a2.png)
