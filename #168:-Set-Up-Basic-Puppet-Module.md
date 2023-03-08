@@ -23,6 +23,12 @@ Copy sudoers file
 
 ## File Structure
 
+```
+ sudo
+   ├── files
+   ├── templates
+   └── manifests
+```
 
 ## File Contents added
 ### /etc/puppetlabs/code/modules/sudo/manifests
@@ -64,6 +70,5 @@ Copy sudoers file
              package { 'vim': ensure => present }
      }
 
-
-
 ## Screenshots
+![image](https://user-images.githubusercontent.com/83617997/223606915-54da86e9-4642-4cd5-9764-45fe5bad3c03.png)
