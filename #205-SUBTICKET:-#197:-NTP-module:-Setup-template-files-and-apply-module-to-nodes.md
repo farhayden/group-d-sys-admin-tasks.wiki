@@ -10,6 +10,8 @@ Note that there are a couple of tricky parts you'll have to work through. Your m
 
 Ops Team Lead
 
+**Sub-ticket is to crate the template and apply the module to all nodes**
+
 ## Servers Involved
 
 - ` Management `
