@@ -18,3 +18,19 @@ Manager
 
 ## Commands Performed
 
+- make these directories and files
+
+mariadb
+
+mariadb/files/50-server.cnf
+
+mariadb/manifests/init.pp
+
+mariadb/manifests/install.pp
+
+mariadb/manifests/config.pp
+
+mariadb/manifests/service.pp
+
+mariadb/templates
+
