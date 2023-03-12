@@ -34,3 +34,8 @@ mariadb/manifests/service.pp
 
 mariadb/templates
 
+- Paste the code from ` Lab 4.1 ` into the ` install.pp ` file
+
+` sudo vim install.pp `
+
+![image](https://user-images.githubusercontent.com/83618008/224568936-6d8b9a99-bf13-4b0f-a496-3c5864943dc4.png)
