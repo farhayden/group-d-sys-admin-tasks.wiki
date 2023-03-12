@@ -64,7 +64,7 @@ mariadb/templates
 
 - Log into ` Database ` server and test
 
-sudo /opt/puppetlabs/bin/puppet agent --test
+` sudo /opt/puppetlabs/bin/puppet agent --test `
 
 ![image](https://user-images.githubusercontent.com/83618008/224574861-8b80f912-b5cc-43a3-b56a-190fc29bc277.png)
 
