@@ -10,7 +10,7 @@ Manager
 
 ## Servers Involved
 
-` Database `
+` Management ` , ` Database `
 
 ## Team Member
 
@@ -18,7 +18,7 @@ Manager
 
 ## Commands Performed
 
-- make these directories and files
+- make these directories and files on the ` Management ` server
 
 mariadb
 
@@ -38,27 +38,37 @@ mariadb/templates
 
 ` sudo vim install.pp `
 
-![image](https://user-images.githubusercontent.com/83618008/224568936-6d8b9a99-bf13-4b0f-a496-3c5864943dc4.png)
+![image](https://user-images.githubusercontent.com/83618008/224573500-9a7f66e2-7a4e-452a-9c85-0ad6abfdf72b.png)
 
 - Paste the code from ` Lab 4.1 (section 3) ` into the ` config.pp ` file
 
 ` sudo vim config.pp `
 
-![image](https://user-images.githubusercontent.com/83618008/224569756-7c97ca8b-67b8-45a0-a595-15f55d82eb82.png)
+![image](https://user-images.githubusercontent.com/83618008/224573579-6dfd92e8-bcc0-410a-b3ed-7e759acdd90b.png)
 
 - Paste the code from ` Lab 4.1 (section 4) ` into the ` manifests/service.pp ` file
 
 ` sudo vim service.pp `
 
-![image](https://user-images.githubusercontent.com/83618008/224570186-6c614ed2-58d3-4d01-856a-5ece2c7a42b9.png)
+![image](https://user-images.githubusercontent.com/83618008/224573680-11c0665a-2323-4cb5-8c0e-bd14e9c03f89.png)
 
 - Paste the code from ` Lab 4.1 (section 5) ` into the ` manifests/init.pp ` file 
 
 ` sudo vim init.pp `
 
-![image](https://user-images.githubusercontent.com/83618008/224570720-a0f960dd-5068-4478-9670-e0225fef0b23.png)
+![image](https://user-images.githubusercontent.com/83618008/224574744-f8d65761-b388-411e-bb98-9114da68eed8.png)
 
-- Log into Management server
+- Edit the ` site.pp ` file in the  ` /etc/puppetlabs/code/environments/production/manifests/ ` directory and ` insert ` the ` include mariadb ` in the database node section of the file pictured bellow
+
+![image](https://user-images.githubusercontent.com/83618008/224573900-cac6af73-f251-4956-ab82-1536be876f3a.png)
+
+- Log into ` Database ` server and test
+
+sudo /opt/puppetlabs/bin/puppet agent --test
+
+![image](https://user-images.githubusercontent.com/83618008/224574861-8b80f912-b5cc-43a3-b56a-190fc29bc277.png)
+
+
 
 
 
