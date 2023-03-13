@@ -103,3 +103,6 @@ Generate passwords
 
 ## Screenshots
 ![image](https://user-images.githubusercontent.com/83617997/224663121-a0958476-c3cb-4bee-9bee-dbed34f8b886.png)
+
+## Troubleshooting
+Could not find a way to successfully incorporate ssh passwords, so used openssl to generate hashed passwords as an alternative
