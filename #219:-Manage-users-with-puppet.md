@@ -28,42 +28,78 @@ Manager
 
 - Greg Seal ` SEALGP1 `
 
-## File Contents added
+## Commands Used
+Generate passwords
 
-To add a template to the module
+` sudo openssl passwd -1 `
+
+## File Structure
+
+```
+ users
+   ├── files
+   ├── templates
+   └── manifests
+```
+
+## File Contents added
+### /etc/puppetlabs/code/modules/user/manifests/init.pp
+
+
+    class user {
+        user { 'sealgp1':
+                ensure => present,
+                comment => 'greg user account',
+                gid => 'group-d',
+                home => '/home/sealgp1',
+                shell => '/bin/bash',
+                managehome => true,
+                password => '$1$FGVMdONL$68.MRHSQKW.SfyhUl4yD4.',
+        }
+        user { 'haydefa1':
+                ensure => present,
+                comment => 'hayden user account',
+                gid => 'group-d',
+                home => '/home/haydefa1',
+                shell => '/bin/bash',
+                managehome => true,
+                password => '$1$S7Jq71vx$S2VNCZziOvhBXVclvH.Uz1'
+        }
+     }
+
 
 ### /etc/puppetlabs/code/environments/production/manifests/site.pp
 
-     node default {}
+    node default {}
 
-     node 'db-x.foo.org.nz' {
+    node 'db-x.foo.org.nz' {
+        include ntp_service
+        include sudo
+        include user
+        include mariadb
+        package { 'vim': ensure => present }
+    }
+
+    node 'backup-x.foo.org.nz' {
         include ntp_service
         include sudo
         include user
         package { 'vim': ensure => present }
-     }
+    }
 
-     node 'backup-x.foo.org.nz' {
+    node 'app-x.foo.org.nz' {
         include ntp_service
         include sudo
         include user
         package { 'vim': ensure => present }
-     }
+    }
 
-     node 'app-x.foo.org.nz' {
+    node 'mgmt-x.foo.org.nz' {
         include ntp_service
         include sudo
         include user
         package { 'vim': ensure => present }
-     }
-
-     node 'mgmt-x.foo.org.nz' {
-        include ntp_service
-        include sudo
-        include user
-        package { 'vim': ensure => present }
-     }
-
+    }
 
 ## Screenshots
-![image](https://user-images.githubusercontent.com/83617997/223856845-d86abc7b-f0ad-407c-8f56-b0922fc781a2.png)
+![image](https://user-images.githubusercontent.com/83617997/224663121-a0958476-c3cb-4bee-9bee-dbed34f8b886.png)
