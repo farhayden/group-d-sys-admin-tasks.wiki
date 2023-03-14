@@ -33,6 +33,14 @@ Generate passwords
 
 ` sudo openssl passwd -1 `
 
+Generate SSH key
+
+` ssh-keygen -f ~/.ssh/[name-of-key] `
+
+View and copy key
+
+` sudo cat ~/.ssh/[name-of-key] `
+
 ## File Structure
 
 ```
