@@ -54,7 +54,11 @@ Generate passwords
                 home => '/home/sealgp1',
                 shell => '/bin/bash',
                 managehome => true,
-                password => '$1$FGVMdONL$68.MRHSQKW.SfyhUl4yD4.',
+        }
+        ssh_authorized_key { 'sealgp1_ssh':
+                user => '',
+                type => 'rsa',
+                key => 'AAAA...GjjQfJ7',
         }
         user { 'haydefa1':
                 ensure => present,
@@ -63,7 +67,11 @@ Generate passwords
                 home => '/home/haydefa1',
                 shell => '/bin/bash',
                 managehome => true,
-                password => '$1$S7Jq71vx$S2VNCZziOvhBXVclvH.Uz1'
+        }
+        ssh_authorized_key { 'sealgp1_ssh':
+                user => '',
+                type => 'rsa',
+                key => 'AAAA...GjjQfJ7',
         }
      }
 
