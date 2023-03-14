@@ -37,36 +37,25 @@ Manager
 
 ### Contents within /etc/hosts/
 
-127.0.0.1 localhost
-
-68.218.47.185 mgmt-x.foo.org.nz
+     127.0.0.1 localhost
+     68.218.47.185 mgmt-x.foo.org.nz
 
 ### Puppet Agent Config File
 /etc/puppetlabs/puppet/puppet.conf
 
-[server]
+     [server]
+     vardir = /opt/puppetlabs/server/data/puppetserver
+     logdir = /var/log/puppetlabs/puppetserver
+     rundir = /var/run/puppetlabs/puppetserver
+     pidfile = /var/run/puppetlabs/puppetserver/puppetserver.pid
+     codedir = /etc/puppetlabs/code
+     dns_alt_names=puppetmaster,puppetserver
 
-vardir = /opt/puppetlabs/server/data/puppetserver
-
-logdir = /var/log/puppetlabs/puppetserver
-
-rundir = /var/run/puppetlabs/puppetserver
-
-pidfile = /var/run/puppetlabs/puppetserver/puppetserver.pid
-
-codedir = /etc/puppetlabs/code
-
-dns_alt_names=puppetmaster,puppetserver
-
-[main]
-
-server = mgmt-x.foo.org.nz
-
-certname = db-x.foo.org.nz
-
-environment = production
-
-runinterval = 1h
+     [main]
+     server = mgmt-x.foo.org.nz
+     certname = db-x.foo.org.nz
+     environment = production
+     runinterval = 1h
 
 ### To start puppet
 
