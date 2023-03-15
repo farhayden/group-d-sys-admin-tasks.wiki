@@ -2,9 +2,9 @@
 
 **This is a sub-ticket of #234: Ser Up Nagios with Puppet**
 
-1.3
+1.3 config class
 
-config class Nagios requires a lot of configuration and we will be working on in over the next few weeks. We will get started today by creating a config class that includes the following: Create a file resource that manages /etc/nagios3/nagios.cfg.
+Nagios requires a lot of configuration and we will be working on in over the next few weeks. We will get started today by creating a config class that includes the following: Create a file resource that manages /etc/nagios3/nagios.cfg.
 
 You can use the default configuration file installed by the package for this. After installing you will find a copy of this file in /etc/nagios3/nagios.cfg.
 
