@@ -18,3 +18,11 @@ Team Members:
  - type command: ` ssh group-d@ ` followed by the IP address of the server you wish to connect to. For example `ssh group-d@28.218.47.211`
  - enter the servers password when prompted
 
+## Module Structure
+
+ module_name
+   ├── files
+   ├── templates
+   │      └── module_name.conf.erb
+   └── manifests
+          └── init.pp
