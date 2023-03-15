@@ -8,7 +8,7 @@
 
 ## Team Members
 
-- Greg Seal (SEALGP1)
+- Gregory Seal (SEALGP1)
 
 ## Commands Run
 
