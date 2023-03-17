@@ -24,3 +24,4 @@ https://remote.op.ac.nz/
 
 ## Troubleshooting
 
+- I made an error in the ` service.pp ` file as I named the service ` nagios ` I performed a ` sudo systemctl status nagios ` command that returned me an error stating "could not find service.nagios" that is when I realised that I needed to call the service ` nagios3 ` instead of ` nagios `
