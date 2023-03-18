@@ -102,4 +102,11 @@ Create a config class to handle the following:
 
 ![image](https://user-images.githubusercontent.com/83617997/226137358-90a3beea-05ec-4023-b253-91eb2ca560e0.png)
 
+## Troubleshooting
+Puppet 6 does not come configures with nagios, so installation of nagios_core module is required.  To install manually use:
+
+` puppet module install puppetlabs-nagios_core --version 1.0.3 `
+
+More info here: [nagios_core](https://forge.puppet.com/modules/puppetlabs/nagios_core/readme)
+
 
