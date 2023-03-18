@@ -102,3 +102,9 @@ Create a config class to handle the following:
                 mode => "0644",
         }
      }
+
+![image](https://user-images.githubusercontent.com/83617997/226137342-73891695-1af5-44c9-962a-f46c6f8772ed.png)
+
+![image](https://user-images.githubusercontent.com/83617997/226137358-90a3beea-05ec-4023-b253-91eb2ca560e0.png)
+
+
