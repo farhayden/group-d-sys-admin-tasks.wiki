@@ -80,11 +80,6 @@ Create a config class to handle the following:
                 require => Class["nagios::install"],
                 notify => Class["nagios::service"],
         }
-        exec { "create_htpasswd.users":
-                command => 'sudo htpasswd -c /etc/nagios3/htpasswd.users nagiosadmin',
-                logoutput => true,
-                path => [ '/bin/', '/sbin/' , '/usr/bin/', '/usr/sbin/' ],
-        }
         file { "/etc/nagios3/conf.d":
                 ensure => directory,
                 mode => "0775",
