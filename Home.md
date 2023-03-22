@@ -7,10 +7,10 @@ Team Members:
 
 ## Group-d Server Details
 
-- Management Server IP address ` 68.218.47.211 ` (Puppet Master)
-- Application Server IP address ` 68.218.47.162 ` (Puppet Agent)
-- Backup Server IP address ` 68.218.47.144 ` (Puppet Agent)
-- Database Server IP address ` 68.218.47.185 ` (Puppet Agent)
+- (Puppet Master) Management Server IP address ` 4.196.154.123 ` ` 10.2.0.7 ` (master) mgmt-x.foo.org.nz  (agent) mgmt-agent.foo.org.nz 
+- (Puppet Agent) Application Server IP address ` 68.218.47.162 ` ` 10.2.0.5 ` app-x.foo.org.nz 
+- (Puppet Agent) Backup Server IP address ` 68.218.47.144 ` ` 10.2.0.4 ` backup-x.foo.org.nz 
+- (Puppet Agent) Database Server IP address ` 68.218.47.185 ` ` 10.2.0.6 ` db-x.foo.org.nz 
 
 ## SSH Into Servers Using Bash
 
