@@ -109,4 +109,7 @@ Puppet 6 does not come configures with nagios, so installation of nagios_core mo
 
 More info here: [nagios_core](https://forge.puppet.com/modules/puppetlabs/nagios_core/readme)
 
+![image](https://user-images.githubusercontent.com/83617997/226789093-685356de-6276-4a74-b9d1-dc1ddbc2311b.png)
+
+
 
