@@ -114,7 +114,14 @@ the following to the config class:
           target => "/etc/nagios3/conf.d/ppt_hostgroups.cfg",
           mode => "0444",
           alias => ’My SSH servers’,
-          members => ’group00db.foo.org.nz, group00app.foo.org.nz, <et al.>’,
+          members => "mgmt-agent.foo.org.nz, db-x.foo.org.nz, app-x.foo.org.nz, backup-x.foo.org.nz, <et al.>",
+     }
+
+     nagios_hostgroup {"my-db-servers":
+           target => "/etc/nagios3/conf.d/ppt_hostgroups.cfg",
+           mode => "0444",
+           alias => "My DB servers",
+           members => "db-x.foo.org.nz, <et al.>",
      }
 
 ## File contents
@@ -153,6 +160,22 @@ but it’s a good example.)
           notification_options => "w,u,c",
           contact_groups => "admins",
      }
+
+     nagios_service {"mariadb":
+                service_description => "db servers",
+                hostgroup_name => "my-db-servers",
+                target => "/etc/nagios3/conf.d/ppt_services.cfg",
+                check_command => "check_mysql",
+                max_check_attempts => 3,
+                retry_check_interval => 1,
+                normal_check_interval => 5,
+                check_period => "24x7",
+                notification_interval => 30,
+                notification_period => "24x7",
+                notification_options => "w,u,c",
+                contact_groups => "admins",
+      }
+
 Once this is done, define a similar service for MariaDB. The relevant check command is check mysql, and of course the
 host group should be the db host group you created.
 
