@@ -179,6 +179,8 @@ but it’s a good example.)
 Once this is done, define a similar service for MariaDB. The relevant check command is check mysql, and of course the
 host group should be the db host group you created.
 
+![image](https://user-images.githubusercontent.com/83618008/227103904-757b3800-d392-472b-8454-b2b56fdf5034.png)
+
 ## File contents
 ### /etc/puppetlabs/code/modules/nagios/manifests/config.pp
 
