@@ -120,6 +120,8 @@ the following to the config class:
 ## File contents
 ### /etc/puppetlabs/code/modules/nagios/manifests/config.pp
 
+![image](https://user-images.githubusercontent.com/83618008/227098813-7f298b2e-b1c0-4b08-a19f-ad69905d56d5.png)
+
 # SubTicket #256 Create Nagios Services
 
 ## Team Members
