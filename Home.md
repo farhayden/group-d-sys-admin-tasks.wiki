@@ -19,6 +19,8 @@ Team Members:
  - enter the servers password when prompted
 
  ## Useful Commands / Locations
+
+ Clear cache ` sudo sync && sudo echo 3 | sudo tee /proc/sys/vm/drop_caches `
  
  Refresh puppet on agent nodes ` sudo /opt/puppetlabs/bin/puppet agent --test `
  
