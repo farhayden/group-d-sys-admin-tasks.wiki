@@ -110,6 +110,9 @@ like to handle all the hosts running ssh services in one go. We do this by creat
 service monitoring to look at all the hosts in the appropriate group. Create a host group for our ssh servers by adding
 the following to the config class:
 
+## File contents
+### /etc/puppetlabs/code/modules/nagios/manifests/config.pp
+
      nagios_hostgroup {"my-ssh-servers":
           target => "/etc/nagios3/conf.d/ppt_hostgroups.cfg",
           mode => "0444",
@@ -124,11 +127,7 @@ the following to the config class:
            members => "db-x.foo.org.nz",
      }
 
-## File contents
-### /etc/puppetlabs/code/modules/nagios/manifests/config.pp
-
-![image](https://user-images.githubusercontent.com/83618008/227098813-7f298b2e-b1c0-4b08-a19f-ad69905d56d5.png)
-![image](https://user-images.githubusercontent.com/83618008/227101632-0022d625-298e-45a9-971f-329b5e5e8b77.png)
+![image](https://user-images.githubusercontent.com/83617997/227809941-c75f96e7-dfdb-430a-97d6-43a8bbb0a51c.png)
 
 # SubTicket #256 Create Nagios Services
 
