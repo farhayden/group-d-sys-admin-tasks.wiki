@@ -45,7 +45,7 @@ want to remove that eventually, but for the time being it’s a useful example, 
                 mode => "0775",
                 owner => "puppet",
         }
-        nagios_host { "db-x.foo.org.nz":
+        nagios_host { "Database":
                 target => "/etc/nagios3/conf.d/ppt_hosts.cfg",
                 alias => "db",
                 check_period => "24x7",
@@ -56,31 +56,31 @@ want to remove that eventually, but for the time being it’s a useful example, 
                 notification_options => "d,u,r",
                 mode => "0644",
         }
-        nagios_host { "app-x.foo.org.nz":
+         nagios_host { "Backup":
+                target => "/etc/nagios3/conf.d/ppt_hosts.cfg",
+                alias => "backups",
+                check_period => "24x7",
+                max_check_attempts => 3,
+                check_command => "check-host-alive",
+                notification_interval => 30,
+                notification_period => "24x7",
+                notification_options => "d,u,r",
+                mode => "0444",
+        }
+        nagios_host { "mgmt.foo.org.nz":
+                target => "/etc/nagios3/conf.d/ppt_hosts.cfg",
+                alias => "mgmt",
+                check_period => "24x7",
+                max_check_attempts => 3,
+                check_command => "check-host-alive",
+                notification_interval => 30,
+                notification_period => "24x7",
+                notification_options => "d,u,r",
+                mode => "0644",
+        }
+        nagios_host { "Application":
                 target => "/etc/nagios3/conf.d/ppt_hosts.cfg",
                 alias => "app",
-                check_period => "24x7",
-                max_check_attempts => 3,
-                check_command => "check-host-alive",
-                notification_interval => 30,
-                notification_period => "24x7",
-                notification_options => "d,u,r",
-                mode => "0444",
-        }
-        nagios_host { "backup-x.foo.org.nz":
-                target => "/etc/nagios3/conf.d/ppt_hosts.cfg",
-                alias => "backup",
-                check_period => "24x7",
-                max_check_attempts => 3,
-                check_command => "check-host-alive",
-                notification_interval => 30,
-                notification_period => "24x7",
-                notification_options => "d,u,r",
-                mode => "0444",
-        }
-        nagios_host { "mgmt-agent.foo.org.nz":
-                target => "/etc/nagios3/conf.d/ppt_hosts.cfg",
-                alias => "mgmt-agent",
                 check_period => "24x7",
                 max_check_attempts => 3,
                 check_command => "check-host-alive",
