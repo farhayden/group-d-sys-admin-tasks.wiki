@@ -95,6 +95,47 @@ Manager
 
 ![signed-certiifate](https://user-images.githubusercontent.com/83618008/222938594-65203b42-a5c9-4a02-97f7-39112c55fe4e.png)
 
+## Files Altered
+
+**/etc/hosts**
+
+     127.0.0.1 localhost
+     127.0.0.1 mgmt
+     10.2.0.8 puppetmaster
+     10.2.0.8 puppet
+     10.2.0.8 mgmt.foo.org.nz
+     # The following lines are desirable for IPv6 capable hosts
+     ::1 ip6-localhost ip6-loopback
+     fe00::0 ip6-localnet
+     ff00::0 ip6-mcastprefix
+     ff02::1 ip6-allnodes
+     ff02::2 ip6-allrouters
+     ff02::3 ip6-allhosts
+
+**/etc/puppetlabs/puppet/puppet.conf**
+
+     # This file can be used to override the default puppet settings.
+     # See the following links for more details on what settings are available:
+     # - https://puppet.com/docs/puppet/latest/config_important_settings.html
+     # - https://puppet.com/docs/puppet/latest/config_about_settings.html
+     # - https://puppet.com/docs/puppet/latest/config_file_main.html
+     # - https://puppet.com/docs/puppet/latest/configuration.html
+     [server]
+     vardir = /opt/puppetlabs/server/data/puppetserver
+     logdir = /var/log/puppetlabs/puppetserver
+     rundir = /var/run/puppetlabs/puppetserver
+     pidfile = /var/run/puppetlabs/puppetserver/puppetserver.pid
+     codedir = /etc/puppetlabs/code
+     dns_alt_names = puppetmaster,puppet,mgmt.foo.org.nz
+     
+     [main]
+     certname = mgmt.foo.org.nz
+     server = mgmt.foo.org.nz
+     runinterval = 1h
+     strict_variables = true
+
+
+
 ## Problems Encountered
 
 The original management had several issues with the ram memory allocation for the starting/restarting of puppetserver. After half a day of troubleshooting and trial and error we decided as a team to try the install on another server and it was successful after the first attempt.
