@@ -114,14 +114,14 @@ the following to the config class:
           target => "/etc/nagios3/conf.d/ppt_hostgroups.cfg",
           mode => "0444",
           alias => ’My SSH servers’,
-          members => "mgmt-agent.foo.org.nz, db-x.foo.org.nz, app-x.foo.org.nz, backup-x.foo.org.nz, <et al.>",
+          members => "mgmt-agent.foo.org.nz, db-x.foo.org.nz, app-x.foo.org.nz, backup-x.foo.org.nz",
      }
 
      nagios_hostgroup {"my-db-servers":
            target => "/etc/nagios3/conf.d/ppt_hostgroups.cfg",
            mode => "0444",
            alias => "My DB servers",
-           members => "db-x.foo.org.nz, <et al.>",
+           members => "db-x.foo.org.nz",
      }
 
 ## File contents
