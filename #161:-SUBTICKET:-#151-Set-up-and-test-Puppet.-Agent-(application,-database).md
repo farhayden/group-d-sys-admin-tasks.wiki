@@ -38,24 +38,26 @@ Manager
 ### Contents within /etc/hosts/
 
      127.0.0.1 localhost
-     68.218.47.185 mgmt-x.foo.org.nz
+     127.0.0.1 Database
+     10.2.0.8 puppetmaster
+     10.2.0.8 puppet
+     10.2.0.8 mgmt.foo.org.nz
+     # The following lines are desirable for IPv6 capable hosts
+     ::1 ip6-localhost ip6-loopback
+     fe00::0 ip6-localnet
+     ff00::0 ip6-mcastprefix
+     ff02::1 ip6-allnodes
+     ff02::2 ip6-allrouters
+     ff02::3 ip6-allhosts
 
 ### Puppet Agent Config File
 /etc/puppetlabs/puppet/puppet.conf
 
-     [server]
-     vardir = /opt/puppetlabs/server/data/puppetserver
-     logdir = /var/log/puppetlabs/puppetserver
-     rundir = /var/run/puppetlabs/puppetserver
-     pidfile = /var/run/puppetlabs/puppetserver/puppetserver.pid
-     codedir = /etc/puppetlabs/code
-     dns_alt_names=puppetmaster,puppetserver
-
      [main]
-     server = mgmt-x.foo.org.nz
-     certname = db-x.foo.org.nz
-     environment = production
+     certname = db.foo.org.nz
+     server = puppetmaster
      runinterval = 1h
+     strict_variables = true
 
 ### To start puppet
 
