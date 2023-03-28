@@ -104,6 +104,9 @@ Now we need to see why that check fails.
 
 ![image](https://user-images.githubusercontent.com/83617997/228162193-4f6532b9-03a4-4c99-85b7-aba52d5d8f1a.png)
 
+ ` /usr/lib/nagios/plugins/check_mysql -H Database `
+
+![image](https://user-images.githubusercontent.com/83617997/228163483-7330c35c-4c66-4688-a064-13dd87c8d768.png)
 
 # SubTicket #270 Investigate MariaDB
 
