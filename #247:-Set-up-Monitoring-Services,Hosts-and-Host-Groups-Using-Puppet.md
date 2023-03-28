@@ -23,7 +23,7 @@ Manager
 
 ## Job Description
 
-Set up application, backup and management servers as Nagios hosts
+Set up application, backup, database and management servers as Nagios hosts
 
 **1) Create hosts**
 
