@@ -71,6 +71,10 @@ Next let’s dig into what that check command does
 
 ![image](https://user-images.githubusercontent.com/83617997/228159943-75691f87-24f7-490f-80bc-f8aed784da6a.png)
 
+![image](https://user-images.githubusercontent.com/83617997/228161019-1c2b2973-417e-440d-9601-af4e2f829e9d.png)
+
+![image](https://user-images.githubusercontent.com/83617997/228160851-44363ffb-1219-4d94-b7e8-3916b8d1efd9.png)
+
 
 # SubTicket #269 Test the Check Command manually
 
@@ -96,6 +100,10 @@ Now we need to see why that check fails.
 - Gregory Seal (SEALGP1)
 
 ## TroubleShooting
+ ` grep -r "check_mysql" /etc/nagios-plugins/config`
+
+![image](https://user-images.githubusercontent.com/83617997/228162193-4f6532b9-03a4-4c99-85b7-aba52d5d8f1a.png)
+
 
 # SubTicket #270 Investigate MariaDB
 
