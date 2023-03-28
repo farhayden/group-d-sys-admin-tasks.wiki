@@ -37,6 +37,8 @@ is to examine our Nagios configuration for performing this service check.
 
 - Greg Seal (SEALGP1)
 
+## TroubleShooting
+
 # SubTicket #268 Review our Configuration File
 
 ## Job Description
@@ -59,6 +61,8 @@ Next let’s dig into what that check command does
 
 - Greg Seal (SEALGP1)
 
+## Troubleshooting
+
 # SubTicket #269 Test the Check Command manually
 
 ## Job Description
@@ -80,7 +84,9 @@ Now we need to see why that check fails.
 
 ## Team Member Involved
 
-- Francis Hayden (HAYDEFA1)
+- Gregory Seal (SEALGP1)
+
+## TroubleShooting
 
 # SubTicket #270 Investigate MariaDB
 
