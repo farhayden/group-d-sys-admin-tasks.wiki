@@ -43,6 +43,7 @@ is to examine our Nagios configuration for performing this service check.
 
 ![Screenshot 2023-03-28 201124](https://user-images.githubusercontent.com/83618008/228157238-4adf67a8-3871-4356-8214-98e7c7dd23d6.png)
 
+![image](https://user-images.githubusercontent.com/83617997/228158788-d02f1260-6004-44e4-b0a3-a8bb3bc77b95.png)
 
 # SubTicket #268 Review our Configuration File
 
@@ -67,6 +68,9 @@ Next let’s dig into what that check command does
 - Greg Seal (SEALGP1)
 
 ## Troubleshooting
+
+![image](https://user-images.githubusercontent.com/83617997/228159943-75691f87-24f7-490f-80bc-f8aed784da6a.png)
+
 
 # SubTicket #269 Test the Check Command manually
 
