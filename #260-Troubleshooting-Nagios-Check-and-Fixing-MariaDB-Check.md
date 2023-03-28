@@ -39,6 +39,11 @@ is to examine our Nagios configuration for performing this service check.
 
 ## TroubleShooting
 
+- ` sudo systemctl status mariadb `
+
+![Screenshot 2023-03-28 201124](https://user-images.githubusercontent.com/83618008/228157238-4adf67a8-3871-4356-8214-98e7c7dd23d6.png)
+
+
 # SubTicket #268 Review our Configuration File
 
 ## Job Description
