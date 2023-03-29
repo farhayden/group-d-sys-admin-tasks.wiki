@@ -1,0 +1,102 @@
+## Job Description
+
+Hi,
+
+Today, start by reading the lab 6.2 notes document on  Teams. 
+This adds a bit more explanation about the tasks you did in the last lab. Then do the tasks in lab 6.2 to set up more detailed monitoring of your servers.
+This lab steps ups the complexity a bit, so just go slowly and think before you act at each step.
+
+Manager
+
+## Servers Involved
+
+- ` Management `
+- ` Backup `
+- ` Application `
+- ` Database `
+
+## Team Members
+
+- Gregory Seal (SEALGP1)
+- Francis Hayden (HAYDEFA1)
+
+# Sub-Ticket #282: Install the NPRE Server
+
+## Job Description
+
+Carry out these tasks on your db server. Once you have this sorted and have completed the setup in your mgmt server
+described below, go back and repeat the process for your app and backup servers.
+
+To run NRPE checks on a host, we must first install the nagios-nrpe-server package. This will install the nagios-nrpe-server service which runs under the user and group nagios.
+
+## Team Member Assigned
+
+## Troubleshooting
+
+# Sub-Ticket #283: NPRE Server Configuration
+
+## Job Description
+
+2 NRPE Server configuration
+
+The NRPE service is configured primarily with the file /etc/nagios/nrpe.cfg. There are two things we need to
+accomplish with this configuration.
+
+First, we need to configure the NRPE service so that it will accept requests to perform checks from the management
+servers. The NRPE service will ignore requests from any host that is not explicitly allowed to request checks. Edit the
+allowed hosts to accept requests from your server, e.g.:
+
+allowed_hosts=mgmt.foo.org.nz
+
+Now we need to configure the NRPE server to perform the disk check. For security reasons, NRPE will only perform the
+checks it has been explicitly configured to do. There are some example ones in the nagios.cfg file, including one that is very close to what we want. Look for the line that reads:
+
+` command[check_hda1]=/usr/lib/nagios/plugins/check_disk -w 20% -c 10% -p /dev/hda1 `
+
+This defines a command called check hda that checks the device /dev/hda1 and issues a warning when only 20% of it's
+space remains free and a critical alert when only 10% remains free.
+
+The only problem is that our systems don't have a
+dev/hda1 device. We can use the df command to see what device we do have mounted to provide the root filesystem
+and change that argument in this file. We probably want to change the command's name as well.
+
+Once these changes are done, it is necessary to restart nagios-nrpe-server so that they will take effect.
+
+## Troubleshooting
+ 
+# Sub-Ticket #284: Nagios Server Configuration
+
+## Job Description
+
+3 Nagios Server Configuration
+
+Now that our remote server is ready, we can con gure the check in Nagios on the management server.
+
+First, Our base Nagios installation does not support performing remote checks with NRPE.We need to add that capability by installing the nagios-nrpe-plugin package.
+
+Next, create a new hostgroup with a name like \Remote Disks". Place your db-x.foo.org.nz host in this new host-group.
+
+Next, create a new service that performs the disk check via NRPE. The command to do this is check nrpe 1arg!check hd.
+This command is defined in the file /etc/nagios-plugins/config/check nrpe.cfg. The single argument, check hd, is
+the name of the command we set up in the nrpe.cfg file on the remote system. You may have named yours something
+different.
+
+## Team Member Assigned
+
+
+
+## Troubleshooting
+
+# Sub-Ticket #285: Follow up
+
+## Job Description
+
+4 Follow up
+
+Once you have NRPE and Nagios reporting on disk space on your db server, apply the NRPE module to your app and
+backups server and add them to the associated hostgroup. Then add other NRPE checks until you are satisfied that you
+are monitoring the states of all your servers thoroughly.
+
+## Team Member Assigned
+
+## Troubleshooting
