@@ -155,11 +155,11 @@ passing in the right values for the -H, -u, and -p options.
 
 ## Troubleshooting
 
-` CREATE USER ’nagios’@’mgmt-x.foo.org.nz’ IDENTIFIED BY ’mypasswd’; `
+` CREATE USER ’nagios’@’mgmt.foo.org.nz’ IDENTIFIED BY ’mypasswd’; `
 
 ![Screenshot 2023-03-28 211600](https://user-images.githubusercontent.com/83618008/228401052-e0599425-3013-41d3-a0f8-61749f1ef336.png)
 
-` GRANT SELECT ON nagiosdb.* to ’nagios’@’mgmt-x.foo.org.nz’ IDENTIFIED BY ’mypasswd’; `
+` GRANT SELECT ON nagiosdb.* to ’nagios’@’mgmt.foo.org.nz’ IDENTIFIED BY ’mypasswd’; `
 
 ![Screenshot 2023-03-28 211933](https://user-images.githubusercontent.com/83618008/228401127-f2435c36-77c4-44d0-84fa-3dabf708758d.png)
 
