@@ -184,6 +184,7 @@ passing. You might have to wait few minuted to see the critical error message di
 
 ## Troubleshooting
 
+![Annotation 2023-03-29 162749](https://user-images.githubusercontent.com/83618008/228422498-698cf401-e325-41e7-ae8f-fe3e043cd31d.png)
 
 
 
