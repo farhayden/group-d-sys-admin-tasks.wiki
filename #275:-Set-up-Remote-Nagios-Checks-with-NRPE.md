@@ -37,6 +37,21 @@ To run NRPE checks on a host, we must first install the nagios-nrpe-server packa
 
 ![apt-install-nagios-npre-server-database-host](https://user-images.githubusercontent.com/83618008/228683958-d0544891-4dcf-4197-9849-74b71ae55449.png)
 
+- Edit the ` npre.cfg ` file at  `/etc/nagios/nrpe.cfg `
+
+- Add ` mgmt ` internal ip to the ` allowed_hosts `
+
+![add-allowed-hosts-to-the-config-file](https://user-images.githubusercontent.com/83618008/228688424-ff106276-a4b1-4350-a07a-958d9c484205.png)
+
+- Add command to the commands section
+
+![add-command-to-the-npre-cfg-file](https://user-images.githubusercontent.com/83618008/228688490-e75a552b-e737-4bb0-ad74-7cf162a93518.png)
+
+- ` nagios-nrpe-server ` system status before the restart
+
+![before-restart](https://user-images.githubusercontent.com/83618008/228688701-6a878117-59da-4bce-859b-c20cc148558e.png)
+
+- ` nagios-nrpe-server ` system status after the restart (notice the ` mgmt ` server's ip is now applied to allowed_hosts)
 
 
 # Sub-Ticket #283: NPRE Server Configuration
