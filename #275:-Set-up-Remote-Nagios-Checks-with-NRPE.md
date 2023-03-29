@@ -86,7 +86,7 @@ and change that argument in this file. We probably want to change the command's 
 
 Once these changes are done, it is necessary to restart nagios-nrpe-server so that they will take effect.
 
-## Team Member Involved
+## Team Member Assigned
 
 - Francis Hayden (HAYDEFA1)
 
