@@ -37,7 +37,7 @@ is to examine our Nagios configuration for performing this service check.
 
 - Greg Seal (SEALGP1)
 
-## TroubleShooting
+## Troubleshooting
 
 - ` sudo systemctl status mariadb `
 
@@ -99,7 +99,7 @@ Now we need to see why that check fails.
 
 - Gregory Seal (SEALGP1)
 
-## TroubleShooting
+## Troubleshooting
  ` grep -r "check_mysql" /etc/nagios-plugins/config`
 
 ![image](https://user-images.githubusercontent.com/83617997/228162193-4f6532b9-03a4-4c99-85b7-aba52d5d8f1a.png)
@@ -153,6 +153,16 @@ passing in the right values for the -H, -u, and -p options.
 
 - Francis Hayden
 
+## Troubleshooting
+
+` CREATE USER ’nagios’@’mgmt-x.foo.org.nz’ IDENTIFIED BY ’mypasswd’; `
+
+![Screenshot 2023-03-28 211600](https://user-images.githubusercontent.com/83618008/228401052-e0599425-3013-41d3-a0f8-61749f1ef336.png)
+
+` GRANT SELECT ON nagiosdb.* to ’nagios’@’mgmt-x.foo.org.nz’ IDENTIFIED BY ’mypasswd’; `
+
+![Screenshot 2023-03-28 211933](https://user-images.githubusercontent.com/83618008/228401127-f2435c36-77c4-44d0-84fa-3dabf708758d.png)
+
 # SubTicket #271 Modify your Check Command
 
 ## Job Description
@@ -171,6 +181,8 @@ passing. You might have to wait few minuted to see the critical error message di
 ## Team Member Assigned
 
 - Francis Hayden (HAYDEFA1)
+
+## Troubleshooting
 
 
 
