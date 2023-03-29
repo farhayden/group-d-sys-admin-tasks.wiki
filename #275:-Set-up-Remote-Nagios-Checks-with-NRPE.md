@@ -33,6 +33,12 @@ To run NRPE checks on a host, we must first install the nagios-nrpe-server packa
 
 ## Troubleshooting
 
+`sudo apt-get install nagios-nrpe-server `
+
+![apt-install-nagios-npre-server-database-host](https://user-images.githubusercontent.com/83618008/228683958-d0544891-4dcf-4197-9849-74b71ae55449.png)
+
+
+
 # Sub-Ticket #283: NPRE Server Configuration
 
 ## Job Description
