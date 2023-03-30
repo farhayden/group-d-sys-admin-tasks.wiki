@@ -193,7 +193,14 @@ the name of the command we set up in the nrpe.cfg file on the remote system. You
 different.
 
 ## Team Member Assigned
+- Greg Seal ` SEALGP1 `
 
+## Commands Used
+Install nagios-nrpe-plugin
+
+ ` sudo apt-get install nagios-nrpe-plugin `
+
+![image](https://user-images.githubusercontent.com/83617997/228969286-25b0f67c-ac93-47cf-a188-659ec9577294.png)
 
 
 ## Troubleshooting
