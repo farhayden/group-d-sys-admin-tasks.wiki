@@ -110,12 +110,70 @@ Once these changes are done, it is necessary to restart nagios-nrpe-server so th
 
 - Change the ` hda1 ` command
 
+![change-check-hda1-command](https://user-images.githubusercontent.com/83618008/228708158-bcc023c8-f4b9-4e1c-839a-dccb7e5f3fb1.png)
+
+- perform another ` sudo systemctl restart nagios-nrpe-server ` command
 
 ### Backup Server
 
+- Edit the ` npre.cfg ` file at  `/etc/nagios/nrpe.cfg `
+
+- Add ` mgmt ` internal ip to the ` allowed_hosts `
+
+![add-mgmt-to-allowed-hosts-Backup-host](https://user-images.githubusercontent.com/83618008/228709789-a8b2f5ea-4ef4-412b-99c3-92fafb3769be.png)
+
+- Add ` check_disk ` command to the `/etc/nagios/nrpe.cfg ` file's command section
+
+![add-command-to-the-npre-cfg-file](https://user-images.githubusercontent.com/83618008/228710232-2c9bf994-bd71-4535-b875-6f014a8634bd.png)
+
+
+- ` nagios-nrpe-server ` system status before the restart
+
+![status-before-restart-backup-host](https://user-images.githubusercontent.com/83618008/228709999-ab273dac-31ad-4049-93b8-ec2d13341a20.png)
+
+- ` nagios-nrpe-server ` system status after the restart (notice the ` mgmt ` server's ip is now applied to allowed_hosts)
+
+![status-after-restart-backup-host](https://user-images.githubusercontent.com/83618008/228710026-1f346704-f345-474c-9628-9e52c2e80a59.png)
+
+- Perform the ` df ` command
+
+![perform-df-command-on-the-Backup-host](https://user-images.githubusercontent.com/83618008/228710053-7293970d-6d47-46f6-84f6-b15793e33b30.png)
+
+- Change the ` hda1 ` command in the `/etc/nagios/nrpe.cfg ` file's command section
+
+![change-hda1-command-back-up-host](https://user-images.githubusercontent.com/83618008/228712176-1ffffbda-f92b-4a3a-94b5-31e5092a5418.png)
+
+- perform another ` sudo systemctl restart nagios-nrpe-server ` command
 
 ### Application Server
 
+- Edit the ` npre.cfg ` file at  `/etc/nagios/nrpe.cfg `
+
+- Add ` mgmt ` internal ip to the ` allowed_hosts `
+
+![add-mgmt-to-allowed-hosts-application-host](https://user-images.githubusercontent.com/83618008/228712304-9706ad5b-4155-4863-a84b-bc845c0b21a0.png)
+
+- Add ` check_disk ` command to the `/etc/nagios/nrpe.cfg ` file's command section
+
+![add-check-disk-command-to-Backup-host](https://user-images.githubusercontent.com/83618008/228712459-41c17b21-d3be-453e-af80-0586ec57aee6.png)
+
+- ` nagios-nrpe-server ` system status before the restart
+
+![check-status-before-restart-application-host](https://user-images.githubusercontent.com/83618008/228712663-6a383f88-e8af-4771-9f3c-261325e36d4c.png)
+
+- ` nagios-nrpe-server ` system status after the restart (notice the ` mgmt ` server's ip is now applied to allowed_hosts)
+
+![status-after-restart-application-host](https://user-images.githubusercontent.com/83618008/228712712-deae76b4-1ffa-4805-98f7-52d5915b3afc.png)
+
+- Perform the ` df ` command
+
+![df-command-application-host](https://user-images.githubusercontent.com/83618008/228713244-7a663064-97d7-4509-893c-3b354adca1a6.png)
+
+- Change the ` hda1 ` command in the `/etc/nagios/nrpe.cfg ` file's command section
+
+![change-hda1-command-application-host](https://user-images.githubusercontent.com/83618008/228713350-d0705a77-9ac8-4412-b930-4ae0e0c6ab83.png)
+
+- perform another ` sudo systemctl restart nagios-nrpe-server ` command
 
 # Sub-Ticket #284: Nagios Server Configuration
 
