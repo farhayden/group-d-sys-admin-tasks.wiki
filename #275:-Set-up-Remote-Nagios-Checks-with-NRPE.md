@@ -35,17 +35,17 @@ To run NRPE checks on a host, we must first install the nagios-nrpe-server packa
 
 ## Troubleshooting
 
-- Database server
+### Database server
 
 `sudo apt-get install nagios-nrpe-server `
 
 ![apt-install-nagios-npre-server-database-host](https://user-images.githubusercontent.com/83618008/228683958-d0544891-4dcf-4197-9849-74b71ae55449.png)
 
-- Backup server
+### Backup server
 
 ![apt-install-nagios-nrpe-server-backup-host](https://user-images.githubusercontent.com/83618008/228702004-b5556616-da32-4276-b409-f9b6514f3348.png)
 
-- Application server
+### Application server
 
 ![apt-install-nagios-nrpe-server-application-host](https://user-images.githubusercontent.com/83618008/228702585-d9baf955-85af-4944-9600-544bdb469cec.png)
 
@@ -84,7 +84,7 @@ Once these changes are done, it is necessary to restart nagios-nrpe-server so th
 
 ## Troubleshooting
 
-- ` Database ` server
+### Database Server
 
 - Edit the ` npre.cfg ` file at  `/etc/nagios/nrpe.cfg `
 
@@ -104,12 +104,12 @@ Once these changes are done, it is necessary to restart nagios-nrpe-server so th
 
 ![after-restart](https://user-images.githubusercontent.com/83618008/228689013-224f1adf-d95f-4c26-8b97-b440f6219a1c.png)
 
-- ` Backup ` server
+### Backup Server
 
 
+### Application Server
 
-- ` Application ` server
- 
+
 # Sub-Ticket #284: Nagios Server Configuration
 
 ## Job Description
