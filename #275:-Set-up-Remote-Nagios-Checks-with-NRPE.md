@@ -104,6 +104,13 @@ Once these changes are done, it is necessary to restart nagios-nrpe-server so th
 
 ![after-restart](https://user-images.githubusercontent.com/83618008/228689013-224f1adf-d95f-4c26-8b97-b440f6219a1c.png)
 
+- Perform the ` df ` command
+
+![df-command-database-host](https://user-images.githubusercontent.com/83618008/228707535-90076b32-f506-4331-adcf-5c5722a7846f.png)
+
+- Change the ` hda1 ` command
+
+
 ### Backup Server
 
 
