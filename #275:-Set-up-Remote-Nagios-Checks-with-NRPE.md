@@ -202,8 +202,35 @@ Install nagios-nrpe-plugin
 
 ![image](https://user-images.githubusercontent.com/83617997/228969286-25b0f67c-ac93-47cf-a188-659ec9577294.png)
 
+## Files updated
+/etc/puppetlabs/code/modules/nagios/manifests/config.pp
+
+        nagios_hostgroup {"remote-disks":
+                target => "/etc/nagios3/conf.d/ppt_hostgroups.cfg",
+                mode => "0444",
+                alias => "Remote Disks",
+                members => "Database",
+        }
+
+        nagios_service {"nrpe":
+                service_description => "nrpe servers",
+                hostgroup_name => "remote-disks",
+                target => "/etc/nagios3/conf.d/ppt_services.cfg",
+                check_command => "check_nrpe!check_sda1",
+                max_check_attempts => 3,
+                retry_check_interval => 1,
+                normal_check_interval => 5,
+                check_period => "24x7",
+                notification_interval => 30,
+                notification_period => "24x7",
+                notification_options => "w,u,c",
+                contact_groups => "admins",
+                mode => "0444",
+        }
 
 ## Troubleshooting
+
+"check_nrpe" differs from the notes which use "check_nrpe_1arg"
 
 # Sub-Ticket #285: Follow up
 
@@ -215,6 +242,21 @@ Once you have NRPE and Nagios reporting on disk space on your db server, apply t
 backups server and add them to the associated hostgroup. Then add other NRPE checks until you are satisfied that you
 are monitoring the states of all your servers thoroughly.
 
+## Files Updated
+/etc/puppetlabs/code/modules/nagios/manifests/config.pp
+
+        nagios_hostgroup {"remote-disks":
+                target => "/etc/nagios3/conf.d/ppt_hostgroups.cfg",
+                mode => "0444",
+                alias => "Remote Disks",
+                members => "Database, Backup, Application",
+        }
+
+
+![image](https://user-images.githubusercontent.com/83617997/228983388-d35e9743-a573-439a-be0e-3b4a19e34d41.png)
+![image](https://user-images.githubusercontent.com/83617997/228983592-02f4edc2-3fd0-469a-9b9e-7057656ab55d.png)
+
 ## Team Member Assigned
+- Greg Seal ` SEALGP1 `
 
 ## Troubleshooting
