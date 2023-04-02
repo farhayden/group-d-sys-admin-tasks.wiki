@@ -72,7 +72,7 @@ Create a config class to handle the following:
 
 
 ## File contents
-### /etc/puppetlabs/code/modules/nagios/manifests/install.pp
+### /etc/puppetlabs/code/modules/nagios/manifests/config.pp
 
      class nagios::config {
         file { "/etc/nagios3/nagios.cfg":
