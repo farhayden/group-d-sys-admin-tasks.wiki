@@ -73,6 +73,7 @@ to manage this.
 
 4. Create a file /etc/nagios-plugins/config/slack.cfg with the following contents (change the channel name to
 your channel):
+
 define command {
          command_name notify-service-by-slack
          command_line /usr/lib/nagios/plugins/nagios.pl -field slack_channel=#your-channel -field \
@@ -92,6 +93,10 @@ define command {
 5. Now, for any contacts you define, you have the option of using for your host and service notification command the
 commands notify-host-by-slack and notify-service-by-slack.
 
+## Servers Involved
+
+- Management
+
 ## Team Member Assigned
 
 - Francis Hayden (HAYDEFA1)
@@ -100,7 +105,38 @@ commands notify-host-by-slack and notify-service-by-slack.
 
 ## Screenshots
 
+- Install the pearl modules ` libwww-perl `
+
+![install-libwww-perl](https://user-images.githubusercontent.com/83618008/230021531-fbb7f0da-1999-4538-a18c-187fc6710f6e.png)
+
+- Install the pearl modules ` libcrypt-ssleay-perl `
+
+![install-libcrypt-ssleay-perl](https://user-images.githubusercontent.com/83618008/230020710-3f4effb0-de09-4717-ae43-ef71dba3e03a.png)
+
+- Download the ` nagios.pl ` template file from git hub
+ 
+![step-1-wget-the-nagios-pl-file](https://user-images.githubusercontent.com/83618008/230022077-b4738901-3bc5-4890-822f-08d8c8ff46b7.png)
+
+-  Edit the file to set the values of ` $opt domain ` and ` $opt token `
+
+![add-opt-domain-and-opt-token](https://user-images.githubusercontent.com/83618008/230023982-d88e338f-a04e-4a53-bed7-77bb26a31075.png)
+
+- Copy the file to ` /usr/lib/nagios/plugins ` and set its permissions to ` 0755 `
+
+![change-permissions-on-nagios-pl-file](https://user-images.githubusercontent.com/83618008/230024780-6e885a23-7ecd-497a-8e0f-5bf3d9826b1e.png)
+
+-  Create a file ` /etc/nagios-plugins/config/slack.cfg ` with the following contents change the channel name to your channel ` group-d `
+
+![change-group-names](https://user-images.githubusercontent.com/83618008/230025367-ccb69716-9b1c-4923-80f0-2ef7d301cd9f.png)
+
 ## Troubleshooting
+
+We noticed that the group names were not configured properly the ` # ` symbol was making the channel name be counted as a comment.
+This made the ` -field ` flag to be commented out too.
+
+![Annotation 2023-04-05 153504](https://user-images.githubusercontent.com/83618008/230027309-efbf65f8-c639-45cd-91e8-1af4be962d14.png)
+
+ 
 
 # Sub-Ticket #300: Configure a Nagios Contact
 
@@ -169,6 +205,13 @@ them to do so. Getting this working well will contribute to your success in the 
 
 ## Files Updated
 
+check_command check_all_disks!20%!10%
+
+
 ## Screenshots
 
+![test](https://user-images.githubusercontent.com/83618008/230021843-b6c82e9f-6a0c-4a80-b868-465b646feda4.png)
+
 ## Troubleshooting
+
+The token we used earlier may have not been saved, we added a new token which solved another of our issues and we started to recieve slack app notifications like pictured above.
