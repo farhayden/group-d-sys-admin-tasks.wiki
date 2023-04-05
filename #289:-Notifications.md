@@ -219,6 +219,8 @@ contact group.
 
 ## Troubleshooting
 
+Remember to add "slackgroup" to any services we want to notify slack
+
 # Sub-Ticket #301: Testing
 
 ## Job Description
