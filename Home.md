@@ -18,6 +18,8 @@ Team Members:
  - type command: ` ssh group-d@ ` followed by the IP address of the server you wish to connect to. For example `ssh group-d@20.70.177.159 `
  - enter the servers password when prompted
 
+- NOTE: this ` SSH ` method will be no longer viable in the second term as we will be using a different process, this section will be updated when we know the details of the new login process.
+
  ## Useful Commands / Locations
 
  Clear cache ` sudo sync && sudo echo 3 | sudo tee /proc/sys/vm/drop_caches `
