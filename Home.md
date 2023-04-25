@@ -7,7 +7,7 @@ Team Members:
 
 ## Group-d Server Details
 
-- (Puppet Master) Management Server IP address ` 4.196.154.123 ` ` 10.2.0.7 ` (master) mgmt-x.foo.org.nz  (agent) mgmt-agent.foo.org.nz 
+- (Puppet Master) Management Server IP address ` 20.70.177.159 ` ` 10.2.0.8 ` (master) mgmt-x.foo.org.nz  (agent) mgmt-agent.foo.org.nz 
 - (Puppet Agent) Application Server IP address ` 68.218.47.162 ` ` 10.2.0.5 ` app-x.foo.org.nz 
 - (Puppet Agent) Backup Server IP address ` 68.218.47.144 ` ` 10.2.0.4 ` backup-x.foo.org.nz 
 - (Puppet Agent) Database Server IP address ` 68.218.47.185 ` ` 10.2.0.6 ` db-x.foo.org.nz 
@@ -15,7 +15,7 @@ Team Members:
 ## SSH Into Servers Using Bash
 
  - open a ` git bash ` terminal
- - type command: ` ssh group-d@ ` followed by the IP address of the server you wish to connect to. For example `ssh group-d@28.218.47.211`
+ - type command: ` ssh group-d@ ` followed by the IP address of the server you wish to connect to. For example `ssh group-d@20.70.177.159 `
  - enter the servers password when prompted
 
  ## Useful Commands / Locations
