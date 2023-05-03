@@ -259,7 +259,7 @@ are monitoring the states of all your servers thoroughly.
 ## Team Member Assigned
 - Greg Seal ` SEALGP1 `
 
-# Sub-Ticket #285: Follow up
+# Sub-Ticket #328: Remote Nagios Checks with NRPE (modulated not manual install)
 
 ## Job Description
 
