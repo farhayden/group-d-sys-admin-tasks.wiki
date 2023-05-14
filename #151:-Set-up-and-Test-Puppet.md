@@ -32,9 +32,9 @@ Manager
 
 ` sudo vim /etc/hosts `
 
-` 68.218.47.211 mgmt-x.foo.org.nz `
+` <external ip address> mgmt-x.foo.org.nz `
 
-` 68.218.47.185 db-x.foo.org.nz `
+` <external ip address> db-x.foo.org.nz `
 
 - Install Puppet Server on Master node (version 6)
 
@@ -101,16 +101,16 @@ Manager
 
      127.0.0.1 localhost
      127.0.0.1 mgmt
-     10.2.0.8 puppetmaster
-     10.2.0.8 puppet
-     10.2.0.8 mgmt.foo.org.nz
+     <mgmt internal ip address> puppetmaster
+     <mgmt internal ip address> puppet
+     <mgmt internal ip address> mgmt.foo.org.nz
      # The following lines are desirable for IPv6 capable hosts
      ::1 ip6-localhost ip6-loopback
-     fe00::0 ip6-localnet
-     ff00::0 ip6-mcastprefix
-     ff02::1 ip6-allnodes
-     ff02::2 ip6-allrouters
-     ff02::3 ip6-allhosts
+     <ipv6 ip> ip6-localnet
+     <ipv6 ip> ip6-mcastprefix
+     <ipv6 ip> ip6-allnodes
+     <ipv6 ip> ip6-allrouters
+     <ipv6 ip> ip6-allhosts
 
 **/etc/puppetlabs/puppet/puppet.conf**
 
