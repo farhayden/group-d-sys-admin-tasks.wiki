@@ -61,6 +61,8 @@
 
 ## Process for Restoration on MGMT server 
 
+1. Set up group-d user
+
 1. Install puppet server on new server https://github.com/farhayden/group-d-sys-admin-tasks/wiki/%23151:-Set-up-and-Test-Puppet
 
 1. Copy backup files to new server 
@@ -76,6 +78,8 @@
 1. Implement necessary firewall settings 
 
 ## Process for Restoration on Agent servers 
+
+1. Set up group-d user
 
 1. Update "hosts" files on management with IP of new server
 
