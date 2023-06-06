@@ -144,6 +144,33 @@ Group-d
 
 - Gregory Seal (SEALGP1)
 
+## Process
 
+## Application Server
+
+Added a script to automate adding users to ownclowd
+
+**File added: /var/www/owncloud/createUsers.sh**
+
+     #!/bin/bash
+     
+     export OC_PASS="password@oe22023"
+     
+     for x in {A..G}
+     do
+             for i in {1..6}
+             do
+                     echo G$x-user$i
+                     sudo -Eu www-data ./occ user:add --password-from-env  --display-name="g$x-user-$i"   --group="$x" g$x-user-$i
+             done
+     done
+
+Script was run with the following output:
+
+![success](https://github.com/farhayden/group-d-sys-admin-tasks/assets/83617997/375f7f13-fa16-497b-a9bd-055ba9f22b9a)
+
+Users successfully added to owncloud
+
+![new-users](https://github.com/farhayden/group-d-sys-admin-tasks/assets/83617997/08dd80f2-fc69-4fb3-aab7-3ca82f7d986d)
 
 
