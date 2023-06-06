@@ -24,7 +24,7 @@ IT Manager.
 
 - Francis Hayden (HAYDEFA1)
 
-# Sub-Ticket #560 Create scripts to add standard and staff users.
+# Sub-Ticket #560 Create scripts to add standard and staff users
 
 ## Job Description
 
@@ -82,11 +82,67 @@ Francis
 
 ![staff-user-creation-App-server](https://github.com/farhayden/group-d-sys-admin-tasks/assets/83618008/08c7ef65-3fcf-4c9a-80c1-0226feba66c7)
 
+- Run ` create_std_user.sh ` script and display new standard users with ` cat /etc/passwd ` on the Backup server
 
+![user-create-Backup-Server](https://github.com/farhayden/group-d-sys-admin-tasks/assets/83618008/00517508-4460-4265-9cf0-1108ab4ad51e)
 
+- Run ` create_staff_user.sh ` script and display new staff users with ` cat /etc/passwd ` on the Backup server
 
+![staff-user-creation-Backup-Server](https://github.com/farhayden/group-d-sys-admin-tasks/assets/83618008/26748325-2d15-49a9-8cf2-e75a845ab7cf)
 
+- Run ` create_std_user.sh ` script and display new standard users with ` cat /etc/passwd ` on the Database server
 
+![user-creation-Database-Server](https://github.com/farhayden/group-d-sys-admin-tasks/assets/83618008/e89df9ef-7888-43c5-a416-a7a9a5122817)
+
+- Run ` create_staff_user.sh ` script and display new staff users with ` cat /etc/passwd ` on the Database server
+
+![staff-user-creation-Database-Server](https://github.com/farhayden/group-d-sys-admin-tasks/assets/83618008/51e7368c-aa5d-4b39-b9c5-1cd4371d634a)
+
+- Run ` create_std_user.sh ` script and display new standard users with ` cat /etc/passwd ` on the Management server
+
+![create-user-Management-server](https://github.com/farhayden/group-d-sys-admin-tasks/assets/83618008/477a9214-b644-480f-bded-164fcc761c95)
+
+- Run ` create_staff_user.sh ` script and display new staff users with ` cat /etc/passwd ` on the Management server
+
+![staff-user-creation-Database-Server](https://github.com/farhayden/group-d-sys-admin-tasks/assets/83618008/d5e3ab2d-b353-4ad0-ad75-6590ed4cb4e8)
+
+- Add user creation scripts to ` rsync ` backups to the ` Storage ` server from the ` Application ` server
+
+![rsync-backup-scripts-App-server](https://github.com/farhayden/group-d-sys-admin-tasks/assets/83618008/0380a649-b98a-4b0c-b462-91edaf947e33)
+
+- Add user creation scripts to ` rsync ` backups to the ` Storage ` server from the ` Backup ` server
+
+![rsync-user-create-scripts-backup-server](https://github.com/farhayden/group-d-sys-admin-tasks/assets/83618008/8cf8c773-124d-4815-840b-18df9d6d7dd0)
+
+- Add user creation scripts to ` rsync ` backups to the ` Storage ` server from the ` Database ` server
+
+![rsync-backup-scripts-Database-server](https://github.com/farhayden/group-d-sys-admin-tasks/assets/83618008/dea43019-124e-4262-812d-023ae592abed)
+
+- Add user creation scripts to ` rsync ` backups to the ` Storage ` server from the ` Management ` server
+
+![rsync-mgmt-user-create-scripts](https://github.com/farhayden/group-d-sys-admin-tasks/assets/83618008/1455c701-3693-4177-af53-31c6ed2ccd15)
+
+# Sub-Ticket #561 Create 6 owncloud users for each of the groups A through G
+
+## Job Description
+
+Hi Group-d,
+
+The Manager has tasked us with creating 6 users for each of the groups A through G.
+
+This could be achieved through the means of a script to automate the creation of the users and assigning them to groups instead of using Owncloud's GUI.
+
+Please note:
+
+The accounts require to have the defualt password as specified by the IT Manager.
+
+Thanks,
+
+Group-d
+
+## Team Members
+
+- Gregory Seal (SEALGP1)
 
 
 
