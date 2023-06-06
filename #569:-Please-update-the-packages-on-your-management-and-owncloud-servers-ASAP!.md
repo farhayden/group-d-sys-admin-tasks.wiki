@@ -32,6 +32,14 @@ This ticket is related to updates of packages on the Manaagement server:
 Thanks,
 Francis
 
+## Servers Involved
+
+- ` Management `
+
+## Team Members
+
+- Francis Hayden (HAYDEFA1)
+
 ## Evidence Screenshots
 
 ![sudo-apt-update-Management](https://github.com/farhayden/group-d-sys-admin-tasks/assets/83618008/f620743b-40d2-459a-9919-4f8c2cc82938)
