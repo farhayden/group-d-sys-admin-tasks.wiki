@@ -12,3 +12,45 @@ Well done, Team!   Thank you for your diligence and proactiveness. See you at ou
 Cheers,
 
 IT Manager.
+
+## Servers Involved
+
+- ` Application `
+- ` Backup `
+- ` Database `
+- ` Management `
+
+## Team Members
+
+- Francis Hayden (HAYDEFA1)
+- Gregory Seal (SEALGP1)
+
+# Sub-Ticket #611: Perform Security Audit on Database and Application Servers
+
+## Job Description
+
+Perform security audit on the Application and Database servers
+
+## Servers Involved
+
+- ` Application `
+- ` Database `
+
+## Team Members
+
+- Gregory Seal (SEALGP1)
+
+# Sub-Ticket #612: Perform Security Audit on Management and Backup Servers
+
+## Job Description
+
+Perform security audit on the Management and Backup servers
+
+## Servers Involved
+
+- ` Management `
+- ` Backup `
+
+## Team Members
+
+- Francis Hayden (HAYDEFA1)
