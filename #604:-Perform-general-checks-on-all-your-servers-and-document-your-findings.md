@@ -40,6 +40,34 @@ Perform security audit on the Application and Database servers
 
 - Gregory Seal (SEALGP1)
 
+## Application Server Checks
+
+### Check logins for anything unusual
+
+### Search for files over 1mb, any oddities
+
+### Search files added in the past week, any oddities
+
+### Check processes running, any oddities
+
+### Check for newly installed packages
+
+### Check for zombie processes
+
+## Database Server Checks
+
+### Check logins for anything unusual
+
+### Search for files over 1mb, any oddities
+
+### Search files added in the past week, any oddities
+
+### Check processes running, any oddities
+
+### Check for newly installed packages
+
+### Check for zombie processes
+
 # Sub-Ticket #612: Perform Security Audit on Management and Backup Servers
 
 ## Job Description
@@ -54,3 +82,31 @@ Perform security audit on the Management and Backup servers
 ## Team Members
 
 - Francis Hayden (HAYDEFA1)
+
+## Management Server Checks
+
+### Check logins for anything unusual
+
+### Search for files over 1mb, any oddities
+
+### Search files added in the past week, any oddities
+
+### Check processes running, any oddities
+
+### Check for newly installed packages
+
+### Check for zombie processes
+
+## Backup Server Checks
+
+### Check logins for anything unusual
+
+### Search for files over 1mb, any oddities
+
+### Search files added in the past week, any oddities
+
+### Check processes running, any oddities
+
+### Check for newly installed packages
+
+### Check for zombie processes
