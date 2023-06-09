@@ -98,6 +98,12 @@ Perform security audit on the Application and Database servers
 
      ` ps axo stat,ppid,pid,comm | grep -w defunct `
 
+### Check that cronjobs are still active
+
+* Look in crontab file to make sure everything is in order
+
+     ` crontab -l `
+
 ## Database Server Checks
 
 ### Check logins for anything unusual
@@ -155,6 +161,12 @@ Perform security audit on the Application and Database servers
 * Look for present zombie processes if not already discovered
 
      ` ps axo stat,ppid,pid,comm | grep -w defunct `
+
+### Check that cronjobs are still active
+
+* Look in crontab file to make sure everything is in order
+
+     ` crontab -l `
 
 # Sub-Ticket #612: Perform Security Audit on Management and Backup Servers
 
@@ -229,6 +241,12 @@ Perform security audit on the Management and Backup servers
 
      ` ps axo stat,ppid,pid,comm | grep -w defunct `
 
+### Check that cronjobs are still active
+
+* Look in crontab file to make sure everything is in order
+
+     ` crontab -l `
+
 ## Backup Server Checks
 
 ### Check logins for anything unusual
@@ -286,3 +304,9 @@ Perform security audit on the Management and Backup servers
 * Look for present zombie processes if not already discovered
 
      ` ps axo stat,ppid,pid,comm | grep -w defunct `
+
+### Check that cronjobs are still active
+
+* Look in crontab file to make sure everything is in order
+
+     ` crontab -l `
