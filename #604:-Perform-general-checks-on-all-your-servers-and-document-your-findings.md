@@ -136,13 +136,19 @@ Perform security audit on the Application and Database servers
 
      ` $ last -ax `
 
+![image](https://github.com/farhayden/group-d-sys-admin-tasks/assets/83617997/acbb97c3-d1b4-49e2-a976-b4b3940b3553)
+
 * Get record of all user login activity
 
      ` $ lastlog `
 
+![image](https://github.com/farhayden/group-d-sys-admin-tasks/assets/83617997/4c53eaa8-e82a-45c6-a45f-89851e951ece)
+
 * Show all user account info
 
      ` $ cat /etc/passwd `
+
+![image](https://github.com/farhayden/group-d-sys-admin-tasks/assets/83617997/4522f802-d23c-4825-ab92-d6f80e5078cb)
 
 ### Search for files over 1mb, any oddities
 
@@ -150,13 +156,19 @@ Perform security audit on the Application and Database servers
 
      ` $ df -h `
 
-* Show all iles over 1MB modified in late May early June
+![image](https://github.com/farhayden/group-d-sys-admin-tasks/assets/83617997/e9d5ac41-b6c1-41a7-9040-99b63b019d21)
 
-     ` $ sudo find / -size +1M -ls | grep 'May 2\|Jun' `
+* Show all iles over 10MB modified in late May early June
+
+     ` $ sudo find / -size +10M -ls | grep 'May 2\|Jun' `
+
+![image](https://github.com/farhayden/group-d-sys-admin-tasks/assets/83617997/ff033f64-be47-4b1e-9257-3fc4558d406b)
 
 * Browse folders for anything obvious that is large
 
      ` $ ncdu / `
+
+![image](https://github.com/farhayden/group-d-sys-admin-tasks/assets/83617997/262934f1-34c9-4ffe-97bd-44ab9830e565)
 
 ### Search files added in the past week, any oddities
 
@@ -166,9 +178,11 @@ Perform security audit on the Application and Database servers
 
 ### Check processes running, any oddities
 
-*  Show all process details
+*  Show all process details, look for zombie processes, processes running etc
 
      ` $ top `
+
+![image](https://github.com/farhayden/group-d-sys-admin-tasks/assets/83617997/cf426219-b6e4-4ddb-8075-0a6f5dcb08b2)
 
 ### Check for newly installed packages
 
@@ -176,17 +190,23 @@ Perform security audit on the Application and Database servers
 
      ` grep " install " /var/log/dpkg.log | grep "2023-06\|2023-05" `
 
+![image](https://github.com/farhayden/group-d-sys-admin-tasks/assets/83617997/f8b84ff6-162c-4e80-8c41-07aa43339a71)
+
 ### Check for zombie processes
 
 * Look for present zombie processes if not already discovered
 
      ` ps axo stat,ppid,pid,comm | grep -w defunct `
 
+![image](https://github.com/farhayden/group-d-sys-admin-tasks/assets/83617997/26cbe605-eb4e-485a-b5ef-5448490851c7)
+
 ### Check that cronjobs are still active
 
 * Look in crontab file to make sure everything is in order
 
      ` crontab -l `
+
+![image](https://github.com/farhayden/group-d-sys-admin-tasks/assets/83617997/bdfc4971-a8ea-4411-b47c-a6bbb32fcff8)
 
 # Sub-Ticket #612: Perform Security Audit on Management and Backup Servers
 
