@@ -98,27 +98,35 @@ Perform security audit on the Application and Database servers
 
 ### Check processes running, any oddities
 
-*  Show all process details
+*  Show all process details, look for zombie processes, processes running etc
 
      ` $ top `
+
+![image](https://github.com/farhayden/group-d-sys-admin-tasks/assets/83617997/d9118686-8ef6-419b-9a61-70e12466abe0)
 
 ### Check for newly installed packages
 
 * Show dpkg log entries for installed packages from May or June this year
 
-     ` grep " install " /var/log/dpkg.log | grep "2023-06\|2023-05" `
+     ` $ grep " install " /var/log/dpkg.log | grep "2023-06\|2023-05" `
+
+![image](https://github.com/farhayden/group-d-sys-admin-tasks/assets/83617997/7f5462ae-7a5a-473c-8075-3facf9bbf69b)
 
 ### Check for zombie processes
 
 * Look for present zombie processes if not already discovered
 
-     ` ps axo stat,ppid,pid,comm | grep -w defunct `
+     ` $ ps axo stat,ppid,pid,comm | grep -w defunct `
+
+![image](https://github.com/farhayden/group-d-sys-admin-tasks/assets/83617997/d929a58f-693c-48d5-9f93-f790ffeaef20)
 
 ### Check that cronjobs are still active
 
 * Look in crontab file to make sure everything is in order
 
      ` crontab -l `
+
+![image](https://github.com/farhayden/group-d-sys-admin-tasks/assets/83617997/b25aa578-3028-4bc4-9347-c62ace2cccb4)
 
 ## Database Server Checks
 
