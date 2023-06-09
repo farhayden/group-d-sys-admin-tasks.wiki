@@ -48,13 +48,21 @@ Perform security audit on the Application and Database servers
 
      ` $ last -ax `
 
+![image](https://github.com/farhayden/group-d-sys-admin-tasks/assets/83617997/dd9b77ce-0361-48b0-ab8b-468a781bb01a)
+
+
 * Get record of all user login activity
 
      ` $ lastlog `
 
+![image](https://github.com/farhayden/group-d-sys-admin-tasks/assets/83617997/273453af-e2b1-40a4-9563-ccdfe8868fb5)
+
+
 * Show all user account info
 
      ` $ cat /etc/passwd `
+
+![image](https://github.com/farhayden/group-d-sys-admin-tasks/assets/83617997/65e46075-85c2-4e77-ab50-cdf780b25f13)
 
 ### Search for files over 1mb, any oddities
 
@@ -62,17 +70,25 @@ Perform security audit on the Application and Database servers
 
      ` $ df -h `
 
+![image](https://github.com/farhayden/group-d-sys-admin-tasks/assets/83617997/ffa007e6-22d8-437d-ba51-336e7c36b9a4)
+
 * Show all iles over 1MB modified in late May early June
 
      ` $ sudo find / -size +1M -ls | grep 'May 2\|Jun' `
+
+![image](https://github.com/farhayden/group-d-sys-admin-tasks/assets/83617997/64d32f13-1996-402a-9294-9036da4133f7)
 
 * Browse folders for anything obvious that is large
 
      ` $ ncdu / `
 
+![image](https://github.com/farhayden/group-d-sys-admin-tasks/assets/83617997/ec90be09-aeee-4ea8-9e8f-d35664ae8fc0)
+
 * Browse owncloud user data
 
-     ` $ ncdu /var/owncloud/data/ `
+     ` $ ncdu /var/www/owncloud/data/ `
+
+![image](https://github.com/farhayden/group-d-sys-admin-tasks/assets/83617997/0d0d8c0f-e52e-44f7-9236-c8867239c9b3)
 
 ### Search files added in the past week, any oddities
 
@@ -133,10 +149,6 @@ Perform security audit on the Application and Database servers
 * Browse folders for anything obvious that is large
 
      ` $ ncdu / `
-
-* Browse owncloud user data
-
-     ` $ ncdu /var/owncloud/data/ `
 
 ### Search files added in the past week, any oddities
 
@@ -213,10 +225,6 @@ Perform security audit on the Management and Backup servers
 
      ` $ ncdu / `
 
-* Browse owncloud user data
-
-     ` $ ncdu /var/owncloud/data/ `
-
 ### Search files added in the past week, any oddities
 
 * Show files modified in the past 7 days
@@ -276,10 +284,6 @@ Perform security audit on the Management and Backup servers
 * Browse folders for anything obvious that is large
 
      ` $ ncdu / `
-
-* Browse owncloud user data
-
-     ` $ ncdu /var/owncloud/data/ `
 
 ### Search files added in the past week, any oddities
 
