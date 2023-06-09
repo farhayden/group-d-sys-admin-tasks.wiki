@@ -44,7 +44,31 @@ Perform security audit on the Application and Database servers
 
 ### Check logins for anything unusual
 
+* Get date and time of previous / current logins
+
+     ` $ last -ax `
+
+* Get record of all user login activity
+
+     ` $ lastlog `
+
+* Show all user account info
+
+     ` $ cat /etc/passwd `
+
 ### Search for files over 1mb, any oddities
+
+* Show all iles over 1MB modified in late May early June
+
+     ` sudo find / -size +1M -ls | grep 'May 2\|Jun' `
+
+* Browse folders for anything obvious that is large
+
+     ` ncdu / `
+
+* Browse owncloud user data
+
+     ` ncdu /var/owncloud/data/ `
 
 ### Search files added in the past week, any oddities
 
