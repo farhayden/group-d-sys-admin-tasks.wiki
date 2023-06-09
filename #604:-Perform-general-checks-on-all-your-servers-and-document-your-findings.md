@@ -385,3 +385,7 @@ No output, so no zombie processes
      ` crontab -l `
 
 ![crontab-Backup](https://github.com/farhayden/group-d-sys-admin-tasks/assets/83618008/5663acbe-01bf-48d1-9be1-c2dcba179235)
+
+# Checklist Table
+
+![Check-table](https://github.com/farhayden/group-d-sys-admin-tasks/assets/83618008/3f703772-1fe1-4f65-8c41-dfeecbaaae8e)
