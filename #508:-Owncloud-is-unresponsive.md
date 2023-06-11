@@ -50,7 +50,7 @@ Francis
 ![apache2-ports-down](https://github.com/farhayden/group-d-sys-admin-tasks/assets/83618008/27a41ca4-2178-4f93-82af-6c577215a780)
 
 
-- We allowed the traffic on those ports by running ` sudo ufw app info "Apache Full" ` and then restarted the apache2 service by using ` sudo systemctl restart apache2 `
+- We allowed the traffic on those ports by running ` sudo ufw allow "Apache Full" ` and then restarted the apache2 service by using ` sudo systemctl restart apache2 `
 
 ![apache2-ports-up](https://github.com/farhayden/group-d-sys-admin-tasks/assets/83618008/1e9be53d-288b-4c48-8d10-268bd92817ea)
 
