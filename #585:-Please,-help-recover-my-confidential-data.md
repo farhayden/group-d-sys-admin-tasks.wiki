@@ -24,6 +24,11 @@ I have attached evidence to show you that I did have this data but now they are 
 
 ## Screenshots
 
+- Confirmation of recovered files on John Doe's Owncloud account 
+
+![recovered-files-for-john-doe](https://github.com/farhayden/group-d-sys-admin-tasks/assets/83618008/165f61ec-62c9-431d-be6b-addef53db01a)
+
+
 ## Extra Notes
 
 For best practice we could have recovered John Doe's files by performing a database backup by running the 
